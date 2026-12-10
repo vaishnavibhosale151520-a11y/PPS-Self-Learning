@@ -1,8 +1,8 @@
-#Programming Through Problem Solving (PPS)
+# Programming Through Problem Solving (PPS)
 
-##Self-Learning Module
+## Self-Learning Module
 
-###Student Details
+### Student Details
 
 * Name: Vaishnavi Bhosale
 * PRN/Roll No.: 58
