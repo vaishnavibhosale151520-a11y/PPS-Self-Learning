@@ -21,6 +21,9 @@ Assignments
 * Assignment 4: Student Records Management
 * Assignment 5: Additional PPS Programs
 
+  How to run
+  gcc assignment1.c -o assignment1  
+
 Technologies Used
 
 * C Programming Language
